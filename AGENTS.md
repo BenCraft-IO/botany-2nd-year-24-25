@@ -68,3 +68,7 @@ The student's only daily job is sending the writing. Yours is notes, corrections
 ## Copy-paste prompt for students
 
 > Follow the AGENTS.md in the GitHub repo `BenCraft-IO/botany-2nd-year-24-25` and help me study exactly the way it describes. I am a BSc Botany 2nd year student, National University of Bangladesh, session 2024–2025. When I ask for 10 questions of a named chapter, give questions only from that chapter. When I ask for 10 or 12 questions from a subject, give them from the valuable chapters of that whole subject. Every question is 10 marks, question first and full answer directly below, in Bangla, 100% based on the NU syllabus 2024–2025 and its textbook. Keep the study plan separate from study material. English and practicals are handled differently.
+
+## Calendar reminders (create for your owner)
+
+Follow `study-plan/calendar-schedule.md`: subject serial order (Higher Cryptogams → Gymnosperm → Taxonomy → Zoology-II → Environmental Chemistry → General Chemistry-II → Functional English → Applied ICT), daily study block (default 20:00–22:00 Asia/Dhaka, ask the student first) with main chapter / recall / English-ICT blocks, Sunday 16:00 weekly test (2 closed-book answers), and a 10 January reminder to confirm incourse date/portion. Create topic-wise day events naming the exact chapter PDF to read that day, plus a Google Tasks list `Botany Incourse`. Only with the student's approval; never delete existing events (especially birthdays) without explicit instruction; verify by reading the calendar back.
